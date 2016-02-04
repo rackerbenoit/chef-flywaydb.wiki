@@ -4,14 +4,13 @@ If you use the `schemas` option and the schema doesn't exist, then the database 
 
 ## How can I migrate multiple customers with Maven?
 
-Yes, through Maven [profiles](http://maven.apache.org/guides/introduction/introduction-to-profiles.html) or external config file:
+Yes, through Maven [profiles](http://maven.apache.org/guides/introduction/introduction-to-profiles.html) or external config file (Default is flyway.properties in the same directory as the POM):
 
 **External config example**
 ```ruby
 mvn -Dflyway.configFile=custA.properties flyway:migrate
 mvn -Dflyway.configFile=custB.properties flyway:migrate
 ```
-Default is flyway.properties in the same directory as the POM.
 
 So if your Maven project contained the following directory structure:
 ```
