@@ -13,7 +13,16 @@ mvn -Dflyway.configFile=custB.properties flyway:migrate
 ```
 Default is flyway.properties in the same directory as the POM.
 
-custA.properties
+So if your Maven project contained the following directory structure:
+```
+/src/main/resources/db/migration/core
+/src/main/resources/db/migration/custA
+/src/main/resources/db/migration/custB
+```
+
+Then your properties (in same location as POM) would look like the following where locations explicitly lists the paths.
+
+_custA.properties_
 ```
 flyway.user=myUser
 flyway.password=mySecretPwd
@@ -21,7 +30,7 @@ flyway.schemas=custA
 flyway.locations=db/migrate/core,db/migrate/custA
 ```
 
-custB.properties
+_custB.properties_
 ```
 flyway.user=myUser
 flyway.password=mySecretPwd
