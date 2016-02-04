@@ -1,4 +1,4 @@
-## Do you need to bootstrap the MySQL database?
+## Do I need to bootstrap the MySQL to create a database?
 
 If you use the `schemas` option and the schema doesn't exist, then the database will be created automatically by flyway.
 
