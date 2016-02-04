@@ -2,9 +2,13 @@
 
 If you use the `schemas` option and the schema doesn't exist, then the database will be created automatically by flyway.
 
+## How can I keep passwords secure?
+
+Don't have valid passwords in conf file or leave them out altogether.  Pass sensitive values via params attribute and set sensitive to true to keep them from being outputted from chef-client run and written to conf file.
+
 ## How can I migrate multiple customers with Maven?
 
-Yes, through [Maven profiles](http://maven.apache.org/guides/introduction/introduction-to-profiles.html) or external config file (Default is flyway.properties in the same directory as the POM):
+Through [Maven profiles](http://maven.apache.org/guides/introduction/introduction-to-profiles.html) or external config file (Default is flyway.properties in the same directory as the POM):
 
 **External config example**
 ```ruby
