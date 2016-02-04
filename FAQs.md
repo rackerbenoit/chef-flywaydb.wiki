@@ -4,7 +4,7 @@ If you use the `schemas` option and the schema doesn't exist, then the database 
 
 ## How can I migrate multiple customers with Maven?
 
-Yes, through Maven [profiles](http://maven.apache.org/guides/introduction/introduction-to-profiles.html) or external config file (Default is flyway.properties in the same directory as the POM):
+Yes, through [Maven profiles](http://maven.apache.org/guides/introduction/introduction-to-profiles.html) or external config file (Default is flyway.properties in the same directory as the POM):
 
 **External config example**
 ```ruby
@@ -37,4 +37,4 @@ flyway.schemas=custB
 flyway.locations=db/migrate/core,db/migrate/custB
 ```
 
-See [Maven Plugin](http://flywaydb.org/documentation/maven/) for more details.
+See [Flyway Maven Plugin](http://flywaydb.org/documentation/maven/) for more details.
