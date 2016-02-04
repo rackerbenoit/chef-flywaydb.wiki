@@ -6,7 +6,7 @@ If you use the `schemas` option and the schema doesn't exist, then the database 
 
 Yes, through Maven [profiles](http://maven.apache.org/guides/introduction/introduction-to-profiles.html) or external config file:
 
-External config example
+**External config example**
 ```ruby
 mvn -Dflyway.configFile=custA.properties flyway:migrate
 mvn -Dflyway.configFile=custB.properties flyway:migrate
